@@ -1,0 +1,5 @@
+{
+  "name": "AI 가상 피팅룸",
+  "description": "모델 사진과 옷 사진을 업로드하면 AI가 자연스럽게 옷을 입혀주는 가상 피팅룸 웹앱입니다.",
+  "requestFramePermissions": []
+}
